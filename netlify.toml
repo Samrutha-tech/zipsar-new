@@ -1,0 +1,4 @@
+[build]
+  base = "Zipsar AntiG/zipsar"
+  publish = ".next"
+  command = "npm run build"
